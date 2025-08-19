@@ -1,0 +1,7 @@
+# depslib dependency file v1.0
+1735534979 source:g:\omar\project os\main.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	<ctype.h>
+

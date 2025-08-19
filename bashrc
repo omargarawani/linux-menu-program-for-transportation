@@ -1,0 +1,1 @@
+alias omar='cat omar'
